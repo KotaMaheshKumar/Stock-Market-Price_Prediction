@@ -8,10 +8,14 @@ from scipy.stats import norm
 import warnings 
 warnings.filterwarnings("ignore")
 
+<<<<<<< HEAD
 
 from backend.yahoopanel import YahooPanel
 
 
+=======
+from yahoopanel import YahooPanel
+>>>>>>> ec7804c (Feature Engineering addition)
 
 class StockFeatureEngineering:
     def __init__(self, stock_data):
@@ -152,6 +156,11 @@ class StockFeatureEngineering:
 
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> ec7804c (Feature Engineering addition)
 =======
 
 
