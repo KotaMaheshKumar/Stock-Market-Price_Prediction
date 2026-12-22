@@ -10,6 +10,7 @@ warnings.filterwarnings("ignore")
 
 from backend.yahoopanel import YahooPanel
 
+
 class StockFeatureEngineering:
     def __init__(self, stock_data):
         self.stock_data = stock_data
@@ -148,6 +149,11 @@ class StockFeatureEngineering:
 
 
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> ec7804c (Feature Engineering addition)
        
 
 
