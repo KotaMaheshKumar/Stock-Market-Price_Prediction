@@ -8,10 +8,9 @@ from scipy.stats import norm
 import warnings 
 warnings.filterwarnings("ignore")
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 
 from backend.yahoopanel import YahooPanel
+
 
 
 class StockFeatureEngineering:
